@@ -1,0 +1,293 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PsychwSan - Psychology Meets Study Hacks</title>
+  <style>
+    /* Reset and base */
+    body, h1, h2, p, ul, li, button, input, form {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background: #f9fafb;
+      color: #333;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    a {text-decoration: none; color: #3366cc;}
+    button {
+      background-color: #3366cc;
+      color: white;
+      border: none;
+      padding: 0.75em 1.5em;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #274b8c;
+    }
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: 1.5rem auto;
+    }
+    header, section, footer {
+      margin-bottom: 2.5rem;
+    }
+    /* Hero */
+    header {
+      background: linear-gradient(135deg, #accbee, #e7f0fd);
+      padding: 3rem 1rem;
+      text-align: center;
+      border-radius: 10px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.75rem;
+      color: #1f3c88;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+      color: #2a4961;
+    }
+
+    /* Email Capture */
+    form {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.8rem;
+    }
+    input[type="email"] {
+      flex: 1 1 250px;
+      padding: 0.75em;
+      border: 1.5px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+    input[type="email"]:focus {
+      border-color: #3366cc;
+      outline: none;
+    }
+
+    /* Product Section */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+      gap: 1.5rem;
+    }
+    .product-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgb(0 0 0 / .1);
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .product-card img {
+      width: 100%;
+      border-radius: 8px;
+      object-fit: cover;
+      margin-bottom: 0.8rem;
+    }
+    .product-card h3 {
+      color: #1f3c88;
+      margin-bottom: 0.5rem;
+      font-size: 1.1rem;
+    }
+    .product-card p {
+      color: #555;
+      font-size: 0.9rem;
+      flex-grow: 1;
+    }
+    .product-card button {
+      margin-top: 1rem;
+      align-self: flex-start;
+    }
+
+    /* Blog Posts */
+    .blog-posts {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+    .blog-post {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgb(0 0 0 / .08);
+      padding: 1rem;
+    }
+    .blog-post h3 {
+      color: #1f3c88;
+      margin-bottom: 0.3rem;
+      font-size: 1.2rem;
+    }
+    .blog-post p {
+      color: #555;
+      font-size: 1rem;
+    }
+    .blog-post a {
+      margin-top: 0.5rem;
+      display: inline-block;
+      font-weight: 600;
+      color: #3366cc;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      background: #e7f0fd;
+      border-radius: 10px;
+      padding: 1.5rem;
+      font-style: italic;
+      color: #204060;
+    }
+
+    /* About */
+    .about {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+    .about img {
+      border-radius: 50%;
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border: 2px solid #3366cc;
+    }
+    .about p {
+      flex: 1;
+      font-size: 1rem;
+      color: #333;
+      line-height: 1.4;
+    }
+
+    /* Footer */
+    footer {
+      background: #204060;
+      color: white;
+      text-align: center;
+      padding: 1.2rem;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #9ecfff;
+      margin: 0 0.5rem;
+      font-weight: 500;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 600px) {
+      .about {
+        flex-direction: column;
+        text-align: center;
+      }
+      .about img {
+        margin-bottom: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Welcome to PsychwSan — where psychology meets study hacks.</h1>
+      <p>Stay focused, stress less, and crush your exams with smart strategies that actually work.</p>
+      <form id="emailCaptureForm">
+        <input type="email" placeholder="Enter your email" required />
+        <button type="submit">Get My Free Study Planner</button>
+      </form>
+    </div>
+  </header>
+
+  <section class="container">
+    <h2>Affiliate Product Categories</h2>
+    <div class="products" id="productSection">
+      <!-- Example Products: Replace images, text, and links -->
+      <div class="product-card">
+        <img src="https://via.placeholder.com/260x150?text=Study+Planner" alt="Study Planner" />
+        <h3>Study Planner</h3>
+        <p>Organize your study time effectively with this handy planner.</p>
+        <button onclick="window.open('https://affiliate-link.com', '_blank')">Shop Now</button>
+      </div>
+      <div class="product-card">
+        <img src="https://via.placeholder.com/260x150?text=Psychology+Book" alt="Psychology Book" />
+        <h3>Psychology Book</h3>
+        <p>Boost your skills with this must-read psychology resource.</p>
+        <button onclick="window.open('https://affiliate-link.com', '_blank')">Shop Now</button>
+      </div>
+      <!-- Add more product cards similarly -->
+    </div>
+  </section>
+
+  <section class="container">
+    <h2>Latest Study Hacks & Resources</h2>
+    <div class="blog-posts" id="blogSection">
+      <article class="blog-post">
+        <h3>Top 7 Psychology-Backed Study Hacks That Actually Work</h3>
+        <p>Discover science-based techniques to improve your learning efficiency...</p>
+        <a href="#">Read More</a>
+      </article>
+      <article class="blog-post">
+        <h3>Best Planners and Tools for Students in 2025</h3>
+        <p>Explore the top tools every student should have this year...</p>
+        <a href="#">Read More</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="container testimonials">
+    <h2>Why Trust Psychology Backed Study Hacks?</h2>
+    <p>"Cognitive psychology research shows that active retrieval practice improves memory retention."</p>
+  </section>
+
+  <section class="container about">
+    <img src="https://via.placeholder.com/100" alt="Sanya" />
+    <p>Hi, I’m Sanya, a psychology student passionate about sharing research-backed hacks to make studying less stressful and more effective. PsychwSan is my way of helping students like you stay motivated and succeed.</p>
+  </section>
+
+  <section class="container">
+    <h2>Join 1,000+ students getting weekly tips & free resources</h2>
+    <form id="emailCaptureFormBottom">
+      <input type="email" placeholder="Your email" required />
+      <button type="submit">Subscribe Now</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>
+      <a href="#">Home</a> | <a href="#">Blog</a> | <a href="#">Resources</a> | <a href="#">Contact</a>
+    </p>
+    <p>Follow me on 
+      <a href="https://pin.it/4PdWnhUhw" target="_blank" rel="noopener">Pinterest</a>
+    </p>
+    <p>This site contains affiliate links. As an Amazon Associate, I may earn from qualifying purchases, at no extra cost to you.</p>
+  </footer>
+
+  <script>
+    // Simple email form submission mockup
+    const formTop = document.getElementById('emailCaptureForm');
+    const formBottom = document.getElementById('emailCaptureFormBottom');
+    const handleSubmit = (event) => {
+      event.preventDefault();
+      alert('Thanks for subscribing! Check your email for the free resource.');
+      event.target.reset();
+    };
+    formTop.addEventListener('submit', handleSubmit);
+    formBottom.addEventListener('submit', handleSubmit);
+  </script>
+</body>
+</html>
+```
